@@ -71,22 +71,6 @@ To view a live example, **[click here](https://ashutosh1919.github.io/)**
 - Now the project is ready to use
 - You can check it using `npm start`, it will open the website locally on your browser.
 
-* **🎨 Custom Splash Screen**: Animated varsity `SY` hexagonal monogram paired with signature typography.
-* **🎓 Education Section**: Verified academic credentials with official high-resolution crests for Lovely Professional University and Army Public School.
-* **💼 Experience & Training**: Structured timeline covering Competitive Programming training at Programming Pathshala, academic advisory leadership, and algorithmic problem solving.
-* **🏆 Verified Certifications with Modal Viewer**:
-  - Oracle Cloud Infrastructure 2025 Certified Foundations Associate Agentic AI
-  - Infosys Springboard – Programming Using C++
-  - TechVeda – MOOC on React.js (Proctored Examination)
-  - CsePathshala – Basic to Beyond Python
-* **🚀 Featured Projects**:
-  - **Landcover-Segmentation**: Semantic segmentation pipeline using PyTorch, U-Net, DeepLabV3+, and ResNet-34.
-  - **ClaimShield**: Multimodal AI insurance claim analysis combining NLP, YOLOv8, and FastAPI.
-  - **AI Digital Asset Manager**: Document intelligence system implementing RAG, FAISS vector embeddings, and OpenAI CLIP.
-  - **Algochowk Nifty Research & UrbanReport**: Quantitative financial research and civic issue reporting.
-* **📄 Vector PDF Resume**: Native 1-page vector resume with embedded clickable links to GitHub, LinkedIn, email, and live project demos.
-* **🌐 Dynamic Theme Engine**: Smooth dark and light theme switching with custom color tokens.
-
 # Customize it to make your own portfolio ✏️
 
 ---
@@ -280,13 +264,6 @@ import myResumePdf from "../../assets/docs/Ashutosh_Hathidara_Resume_ML.pdf"
 - The last step in deploying is to enable `Github Pages` in settings of the repository and select `gh-pages` branch.
 
 Now, your website is successfully deployed and you can visit it at `<your-github-username>.github.io`.  
-If you are stuck somewhere and want to observe the deployment process in depth, then please watch below video.
-
-<p align="center"> 
-    <a href="http://www.youtube.com/watch?v=IwBS39TOmpA" target="_blank">
-    <img src="http://img.youtube.com/vi/IwBS39TOmpA/0.jpg"></img>
-  </a>
-</p>
 
 # Technologies used 🛠️
 
