@@ -1,6 +1,28 @@
 {
   "data": [
     {
+      "id": "sumityadav026-Raksha",
+      "name": "Raksha",
+      "createdAt": "2026-12-01T00:00:00Z",
+      "url": "https://github.com/sumityadav026/Raksha",
+      "description": "AI Browser Privacy Shield combining fine-tuned BERT NER, Indian PII detection, FastAPI selective text & irreversible image redaction, Manifest V3 Chrome extension, and React dashboard.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "FastAPI",
+          "iconifyClass": "simple-icons:fastapi"
+        },
+        {
+          "name": "React",
+          "iconifyClass": "simple-icons:react"
+        }
+      ]
+    },
+    {
       "id": "sumityadav026-landcover-segmentation",
       "name": "landcover-segmentation",
       "createdAt": "2026-11-01T00:00:00Z",

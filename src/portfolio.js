@@ -419,6 +419,28 @@ const experience = {
       title: "Academic & Leadership",
       experiences: [
         {
+          title: "Winner, AWS re:Invent Workshop at MLH Hack Days LPU 2026",
+          company: "MLH Hack Days LPU 2026",
+          company_url: "https://github.com/sumityadav026",
+          logo_path: "aws_mlh_hackdays_logo.png",
+          duration: "Dec' 2026",
+          location: "Phagwara, Punjab",
+          description:
+            "Built Sarkari Sathi, a multilingual, voice-first AI guide to government services, featuring verified service information and privacy-conscious document checks.",
+          color: "#FF9900",
+        },
+        {
+          title: "Finalist, Dev Storm Hackathon",
+          company: "Dev Storm Hackathon",
+          company_url: "https://github.com/sumityadav026/UrbanReport",
+          logo_path: "syncgaze_logo.png",
+          duration: "Aug' 2026",
+          location: "Punjab, India",
+          description:
+            "Built UrbanReport, an end-to-end civic complaint reporting and tracking web app enabling citizens to submit geotagged reports with image uploads, severity levels and interactive map visualization.",
+          color: "#0C9D58",
+        },
+        {
           title: "Coordinator",
           company: "Student Academic Advisory Committee (CSE Department)",
           company_url: "https://www.lpu.in",
@@ -429,33 +451,22 @@ const experience = {
             "Helped restructure and modernise the Computer Science curriculum by providing recommendations on relevant technologies, courses, and industry-oriented skills.",
           color: "#4285F4",
         },
-        {
-          title: "Hackathon Finalist",
-          company: "Dev Storm Hackathon",
-          company_url: "https://github.com/sumityadav026",
-          logo_path: "syncgaze_logo.png",
-          duration: "Aug' 2026",
-          location: "Punjab, India",
-          description:
-            "Advanced to the final round by developing and presenting a competitive technical solution combining machine learning models with robust backend software engineering.",
-          color: "#0C9D58",
-        },
-        {
-          title: "150+ LeetCode Problems Solved",
-          company: "LeetCode Practice",
-          company_url: "https://leetcode.com/u/0fjfzfy7jz/",
-          logo_path: "leetcode_logo.png",
-          duration: "Aug' 2025",
-          location: "Online",
-          description:
-            "Solved 150+ LeetCode problems across core Data Structures and Algorithms topics, including arrays, strings, trees, graphs, and dynamic programming.",
-          color: "#F79F1B",
-        },
       ],
     },
     {
       title: "Projects & Engineering",
       experiences: [
+        {
+          title: "AI & Privacy Systems Engineer",
+          company: "Raksha — AI Browser Privacy Shield",
+          company_url: "https://github.com/sumityadav026/Raksha",
+          logo_path: "developerActivity.svg",
+          duration: "Dec' 2026",
+          location: "Phagwara, Punjab",
+          description:
+            "Fine-tuned BERT NER to 0.948 F1 on 2,000 held-out English AI4Privacy samples, adding rule-based detection of Indian IDs (Aadhaar, PAN, UPI, IFSC) and privacy risk scoring. Built FastAPI APIs for selective text and irreversible image redaction using Tesseract OCR and OpenCV face/QR/barcode detection, with metadata removal and OCR verification. Developed a Manifest V3 Chrome extension for upload interception, webpage scanning and pre-submit warnings, plus a React dashboard for protection tools and activity metrics.",
+          color: "#6366f1",
+        },
         {
           title: "Deep Learning Engineer",
           company: "Landcover Segmentation",
